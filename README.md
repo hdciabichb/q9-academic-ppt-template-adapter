@@ -8,6 +8,7 @@ A reusable Agent Skill and CLI toolkit for adapting academic papers, figures, or
 .
 ├── SKILL.md                                  # Agent-loadable Skill definition (YAML frontmatter + 5-step workflow)
 ├── SUBMISSION.md                             # Competition summary (好任务 / 好作品 / 好效果)
+├── GITHUB_URL.txt                            # Public repository link for the GitHub bonus item
 ├── README.md                                 # Public overview, setup, and reuse guide
 ├── references/
 │   ├── ooxml_inheritance_and_tokens.md       # OOXML master/layout/theme chain & safe part cloning
@@ -19,7 +20,7 @@ A reusable Agent Skill and CLI toolkit for adapting academic papers, figures, or
 │   ├── render_preview.py                     # PDF/PNG exporter, contact sheet, pixel diagnostics & review-template writer
 │   └── audit_delivery.py                     # Pure-stdlib whole-deck 6-dimension quality & contract auditor
 ├── examples/
-│   └── minimal_synthetic_walkthrough.md      # Synthetic 3-slide interface walkthrough (not a competition case)
+│   └── minimal_synthetic_walkthrough.md      # Synthetic 2-slide interface walkthrough (not a competition case)
 └── tests/
     └── test_suite.py                         # Self-contained unittest suite (temp dirs only, zero binary artifacts)
 ```
